@@ -1,0 +1,302 @@
+[
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Crypturellus resonans",
+      "ott_id": 6521477,
+      "parent": 870604,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521477"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Macropygia albicapilla",
+      "ott_id": 6521478,
+      "parent": 358716,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521478"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Hierococcyx tiganada",
+      "ott_id": 6521479,
+      "parent": 589929,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521479"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Patagona peruviana",
+      "ott_id": 6521480,
+      "parent": 141988,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521480"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Tringa inornata",
+      "ott_id": 6521481,
+      "parent": 719093,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521481"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Bubo nigrescens",
+      "ott_id": 6521482,
+      "parent": 402451,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521482"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Bubo nacurutu",
+      "ott_id": 6521483,
+      "parent": 402451,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521483"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Ketupa doerriesi",
+      "ott_id": 6521484,
+      "parent": 445329,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521484"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Syma ochracea",
+      "ott_id": 6521485,
+      "parent": 234477,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521485"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Tanysiptera margarethae",
+      "ott_id": 6521486,
+      "parent": 234475,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521486"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Tanysiptera obiensis",
+      "ott_id": 6521487,
+      "parent": 234475,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521487"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Tanysiptera nais",
+      "ott_id": 6521488,
+      "parent": 234475,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521488"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Cymbirhynchus affinis",
+      "ott_id": 6521489,
+      "parent": 395858,
+      "rank": "species",
+      "sourceinfo": "additions-6521477-6521489:6521489"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Camptostoma pusillum",
+      "ott_id": 6521503,
+      "parent": 664790,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521503"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Camptostoma napaeum",
+      "ott_id": 6521504,
+      "parent": 664790,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521504"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Camptostoma sclateri",
+      "ott_id": 6521505,
+      "parent": 664790,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521505"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Mitrephanes aurantiiventris",
+      "ott_id": 6521506,
+      "parent": 1044513,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521506"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Ptilorrhoa nigricrissus",
+      "ott_id": 6521507,
+      "parent": 843510,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521507"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Ptilorrhoa urrissia",
+      "ott_id": 6521508,
+      "parent": 843510,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521508"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Hylophilus moxensis",
+      "ott_id": 6521509,
+      "parent": 669573,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521509"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Rhipidura laguceria",
+      "ott_id": 6521510,
+      "parent": 21006,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521510"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Psalidoprocne centralis",
+      "ott_id": 6521511,
+      "parent": 302793,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521511"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Hypsipetes flavicaudus",
+      "ott_id": 6521512,
+      "parent": 131999,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521512"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Pycnonotus porphyreus",
+      "ott_id": 6521513,
+      "parent": 92678,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521513"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Mixornis woodi",
+      "ott_id": 6521514,
+      "parent": 4947690,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521514"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Cistothorus paludicola",
+      "ott_id": 6521515,
+      "parent": 932505,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521515"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Myophonus flavirostris",
+      "ott_id": 6521516,
+      "parent": 102473,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521516"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Enicurus frontalis",
+      "ott_id": 6521517,
+      "parent": 53643,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521517"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Diglossa melanopis",
+      "ott_id": 6521518,
+      "parent": 665185,
+      "rank": "species",
+      "sourceinfo": "additions-6521503-6521518:6521518"
+    }
+  },
+  {
+    "action": "add",
+    "taxon": {
+      "name": "Myzomela babarensis",
+      "ott_id": 6521519,
+      "parent": 1092345,
+      "rank": "species",
+      "sourceinfo": "additions-6521519-6521519:6521519"
+    }
+  }
+]
